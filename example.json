@@ -1,0 +1,14 @@
+[
+  {
+    "session": "capture-01",
+    "split": "train"
+  },
+  {
+    "session": "capture-01",
+    "split": "validation"
+  },
+  {
+    "session": "capture-02",
+    "split": "test"
+  }
+]
